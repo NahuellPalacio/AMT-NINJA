@@ -1,0 +1,13 @@
+build/
+backups/
+__pycache__/
+
+# datos privados del panel (cuentas y cierres cargados a mano)
+panel/datos/
+
+# evidencia local: registros de NinjaTrader, datos de mercado y capturas (5 GB, con datos de cuentas)
+evidencia/
+
+# secretos y binarios de Python
+.env
+*.pyc

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MNQ · Seguimiento</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23257de0'/%3E%3Cpath d='M3 11l3-4 3 2 4-5' stroke='white' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div id="banda"></div>
+<header class="cabecera">
+  <div class="cabecera-in">
+    <div class="marca">MNQ <small>seguimiento</small></div>
+    <nav class="tabs" role="tablist" aria-label="Secciones" id="tabs"></nav>
+    <div class="estado-barra" id="estado-barra" aria-live="polite"></div>
+    <button class="icono-btn" id="tema" type="button" title="Cambiar entre claro y oscuro" aria-label="Cambiar entre tema claro y oscuro">◐</button>
+  </div>
+</header>
+<main id="main" aria-live="polite"></main>
+<div id="tip" role="tooltip"></div>
+<dialog id="dlg-cuenta" aria-labelledby="dlg-titulo"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

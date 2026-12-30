@@ -1,0 +1,6 @@
+# Dependencias del panel de seguimiento (todas gratuitas; ya están instaladas en esta PC).
+#   pip install -r panel\requirements.txt
+fastapi>=0.110
+uvicorn>=0.29
+# solo para panel\autoprueba.py (cliente de pruebas de FastAPI)
+httpx>=0.27
